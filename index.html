@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HostPro - Hosting va Domen</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>HostPro</h1>
+            <p>Professional Hosting va Domen Xizmatlari</p>
+        </header>
+
+        <div class="domain-search">
+            <h2>Domeningizni Tekshiring</h2>
+            <div class="search-box">
+                <input type="text" id="domainInput" placeholder="example.com">
+                <button onclick="checkDomain()">Tekshirish</button>
+            </div>
+        </div>
+
+        <div class="plans" id="plansContainer">
+            <!-- Plans will be loaded here by JS -->
+        </div>
+    </div>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h2>Domen Tekshirish Natijasi</h2>
+            <p id="modalMessage"></p>
+            <button onclick="closeModal()">Yopish</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
